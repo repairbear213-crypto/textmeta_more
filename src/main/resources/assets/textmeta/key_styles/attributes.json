@@ -1,0 +1,5 @@
+{
+  "attribute.modifier.plus.*": "fx=\"wave(speed=0.6,amp=0.6)\"",
+  "attribute.modifier.equals.*": "fx=\"wave(speed=0.6,amp=0.6)\"",
+  "attribute.modifier.take.*": "fx=\"shake(speed=12,amp=0.35)\""
+}

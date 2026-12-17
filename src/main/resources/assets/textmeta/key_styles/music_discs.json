@@ -1,0 +1,4 @@
+{
+  "item.minecraft.music_disc_*.desc": "fx=\"wave(speed=0.6,amp=0.5,phase=0.6)\"",
+  "item.minecraft.music_disc_*": "fx=\"fade(from=#A9B4FF,to=#C9A9E8,time=3) fade(from=#C9A9E8,to=#A9B4FF,time=3)\""
+}

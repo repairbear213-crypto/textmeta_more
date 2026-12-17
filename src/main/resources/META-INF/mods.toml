@@ -3,30 +3,30 @@ loaderVersion="[47,)"
 license="MIT"
 
 [[mods]]
-modId="textmeta_vanilla"
+modId="textmeta_more"
 version="${version}"
-displayName="TextMeta Vanilla"
+displayName="TextMeta:More"
 authors="repairbear"
 displayTest="IGNORE_ALL_VERSION"
-description='''TextMeta effects for vanilla item names.'''
+description='''TextMeta effects for more text.'''
 
-[[dependencies.textmeta_vanilla]]
+[[dependencies.textmeta_more]]
 modId="forge"
 mandatory=true
 versionRange="[47,)"
 ordering="NONE"
 side="CLIENT"
 
-[[dependencies.textmeta_vanilla]]
+[[dependencies.textmeta_more]]
 modId="minecraft"
 mandatory=true
 versionRange="[1.20.1,1.21)"
 ordering="NONE"
 side="CLIENT"
 
-[[dependencies.textmeta_vanilla]]
+[[dependencies.textmeta_more]]
 modId="textmeta"
 mandatory=true
-versionRange="[0.9.0,)"
+versionRange="[0.11.0,)"
 ordering="AFTER"
 side="CLIENT"

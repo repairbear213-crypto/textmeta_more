@@ -1,0 +1,12 @@
+{
+  "item.minecraft.echo_shard": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "item.minecraft.recovery_compass": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "item.minecraft.disc_fragment_5": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.sculk": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.sculk_vein": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.sculk_catalyst": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.sculk_sensor": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.calibrated_sculk_sensor": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.sculk_shrieker": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
+  "block.minecraft.reinforced_deepslate": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)"
+}

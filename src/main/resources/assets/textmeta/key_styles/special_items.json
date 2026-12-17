@@ -1,0 +1,19 @@
+{
+  "item.minecraft.nether_star": "bold,fx=rainbow(speed=0.4,sat=0.5)",
+  "item.minecraft.enchanted_golden_apple": "color=#FFD94A,outline=#6B4500,fx=spin(turns=1,random=0.15,every=1.2,lasts=0.6)",
+  "item.minecraft.elytra": "color=#D9B8FF,fx=wave(speed=1,amp=1.2)",
+  "item.minecraft.netherite_sword": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_pickaxe": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_axe": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_shovel": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_hoe": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_helmet": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_chestplate": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_leggings": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.netherite_boots": "color=#D8A7A7,outline=#4A0A0A",
+  "item.minecraft.totem_of_undying": "color=#55FF55,fx=\"fade(from=#55FF55,to=#FFD94A,time=0.8) fade(from=#FFD94A,to=#55FF55,time=0.8)\"",
+  "item.minecraft.trident": "color=#5FD7E8,fx=\"wave(speed=1,amp=1.2)\"",
+  "item.minecraft.turtle_helmet": "color=#4FBF6A,fx=\"bob(speed=0.4,amp=1.2)\"",
+  "item.minecraft.golden_carrot": "fx=\"fade(from=#FFCF3D,to=#FFF6B8,time=0.8)+bob(speed=1.25,amp=0.8,time=0.8) fade(from=#FFF6B8,to=#FFCF3D,time=0.8)+bob(speed=1.25,amp=0.8,time=0.8)\"",
+  "item.minecraft.golden_apple": "fx=\"fade(from=#FFCF3D,to=#FFF6B8,time=0.8)+wave(speed=1.25,amp=0.6,time=0.8) fade(from=#FFF6B8,to=#FFCF3D,time=0.8)+wave(speed=1.25,amp=0.6,time=0.8)\""
+}

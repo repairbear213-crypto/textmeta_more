@@ -1,0 +1,20 @@
+{
+  "command.unknown.command": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "command.unknown.argument": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "command.failed": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "command.exception": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "command.expected.separator": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "command.context.here": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.entity.notfound.entity": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.entity.notfound.player": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.entity.invalid": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.player.unknown": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.item.id.invalid": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.block.id.invalid": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.pos.unloaded": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.pos.outofworld": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.integer.low": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "argument.integer.big": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "parsing.int.expected": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3",
+  "parsing.int.invalid": "fx=\"shake(speed=20,amp=0.9,time=0.4)\",cooldown=3"
+}

@@ -1,0 +1,23 @@
+{
+  "block.minecraft.furnace": "fx=\"fade(from=#FF9933,to=#FFD27A,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5) fade(from=#FFD27A,to=#FF9933,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5)\"",
+  "block.minecraft.blast_furnace": "fx=\"fade(from=#8FC8FF,to=#FFFFFF,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5) fade(from=#FFFFFF,to=#8FC8FF,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5)\"",
+  "block.minecraft.smoker": "color=#B8A090,fx=\"wave(speed=0.35,amp=1,phase=0.8)\"",
+  "block.minecraft.anvil": "color=#A8A8B0,fx=\"shake(speed=25,amp=0.7,time=0.3)\",cooldown=2.5",
+  "block.minecraft.chipped_anvil": "color=#A8A8B0,fx=\"shake(speed=25,amp=1.0,time=0.3)\",cooldown=2.5",
+  "block.minecraft.damaged_anvil": "color=#A8A8B0,fx=\"shake(speed=25,amp=1.4,time=0.3)\",cooldown=2.5",
+  "block.minecraft.crafting_table": "color=#C29D62,fx=\"bob(speed=2,amp=1.2,time=0.5)\",cooldown=1.5",
+  "block.minecraft.smithing_table": "color=#9A8FB0,fx=\"bob(speed=2,amp=1.2,time=0.5)\",cooldown=1.5",
+  "block.minecraft.stonecutter": "color=#B0B0B0,fx=\"spin(turns=1,speed=2)\",stagger=0.08,cooldown=3",
+  "block.minecraft.grindstone": "color=#A8A8A8,fx=\"spin(turns=1,speed=2)\",stagger=0.08,cooldown=3",
+  "block.minecraft.cartography_table": "color=#8FB0C8,fx=\"bob(speed=1,amp=1.5,time=1)\",stagger=0.1,cooldown=2",
+  "block.minecraft.fletching_table": "color=#D7C185,fx=\"bob(speed=1,amp=1.5,time=1)\",stagger=0.1,cooldown=2",
+  "block.minecraft.loom": "color=#D89A7A,fx=\"bob(speed=1,amp=1.5,time=1)\",stagger=0.1,cooldown=2",
+  "block.minecraft.composter": "color=#7FBF4A,fx=\"bob(speed=1.5,amp=1,time=0.66667)\",stagger=0.13,cooldown=0.5",
+  "block.minecraft.jukebox": "color=#C88A6A,fx=\"wave(speed=1.5,amp=1.2,phase=0.9)\"",
+  "block.minecraft.bookshelf": "color=#C29D62,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3",
+  "block.minecraft.chiseled_bookshelf": "color=#B8915A,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3",
+  "block.minecraft.lectern": "color=#D0A870,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3",
+  "item.minecraft.book": "color=#D9A066,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3",
+  "item.minecraft.writable_book": "color=#E8D0A0,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3",
+  "item.minecraft.map": "color=#E8DCB0,fx=\"flip(time=0.6)\",stagger=0.1,cooldown=3"
+}

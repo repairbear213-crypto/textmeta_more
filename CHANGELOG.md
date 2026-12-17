@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.3.3
+
+- Added effects for advancement titles, workstations, tools, materials and food.
+- Calmer Note Block and Nether Quartz effects; buttons and pressure plates match their material colors.
+- Replaced tilting effects.
+- Fixed the Eye of Ender always spinning the same letters.
+
+## 0.3.2
+
+- Requires TextMeta 0.11.0 or newer.
+- To customize effects in a resource pack, use `assets/textmeta/key_styles/zz_custom.json`.
+
+## 0.3.1
+
+- Renamed to TextMeta:More.
+- New effects for more items and blocks; each potion effect now moves differently.
+- Redstone items have their own effects; Trapped Chest effect removed.
+- Enchanted item names ripple in tooltips.
+- Fixed the Wither boss bar not animating.
+
 ## 0.3.0
 
 - Effects for ores, materials, redstone items, mob heads, shulker boxes, attribute lines, boss names and more.

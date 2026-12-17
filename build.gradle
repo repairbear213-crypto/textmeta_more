@@ -16,7 +16,7 @@ repositories {
 
 dependencies {
     minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
-    compileOnly fg.deobf('local:textmeta-1_20_1:0_9_0')
+    compileOnly fg.deobf('local:textmeta-1_20_1:0_11_0')
 }
 
 processResources {
@@ -26,6 +26,6 @@ processResources {
 
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 jar {
-    archiveFileName = "textmeta_vanila-${project.version}-1.20.1-forge.jar"
+    archiveFileName = "textmeta_more-${project.version}-1.20.1-forge.jar"
     finalizedBy 'reobfJar'
 }

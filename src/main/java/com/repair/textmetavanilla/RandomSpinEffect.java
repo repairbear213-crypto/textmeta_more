@@ -4,7 +4,10 @@ import com.repair.textmeta.api.effect.EffectParams;
 import com.repair.textmeta.api.effect.GlyphState;
 import com.repair.textmeta.api.effect.TextEffect;
 
-/** Now and then, a random character makes one full turn. */
+/**
+ * Now and then, a random character makes one full turn. Uses a real clock, so the
+ * choice stays random even when the effect is combined with a repeating colour fade.
+ */
 final class RandomSpinEffect implements TextEffect {
     private final double interval;
     private final double length;
@@ -18,12 +21,9 @@ final class RandomSpinEffect implements TextEffect {
 
     @Override
     public void apply(GlyphState state, int index, double time, double duration) {
-        spin(state, index, System.nanoTime() / 1.0e9);
-    }
-
-    void spin(GlyphState state, int index, double now) {
+        double now = System.nanoTime() / 1.0e9;
         long slot = (long) (now / interval);
-        long roll = GlitchEffect.mix(slot * 1031 + index);
+        long roll = mix(slot * 1031 + index);
         if ((roll & 0xFFFF) / 65536.0 >= chance) {
             return;
         }
@@ -34,5 +34,11 @@ final class RandomSpinEffect implements TextEffect {
         }
         double eased = progress * progress * (3.0 - 2.0 * progress);
         state.rot += (float) (eased * Math.PI * 2.0);
+    }
+
+    private static long mix(long v) {
+        v = (v ^ (v >>> 30)) * 0xBF58476D1CE4E5B9L;
+        v = (v ^ (v >>> 27)) * 0x94D049BB133111EBL;
+        return v ^ (v >>> 31);
     }
 }

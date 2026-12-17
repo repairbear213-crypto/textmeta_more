@@ -1,0 +1,20 @@
+{
+  "item.minecraft.shulker_shell": "color=#C9A0DC,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=2",
+  "block.minecraft.shulker_box": "color=#B48AB4,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.white_shulker_box": "color=#F2F2F2,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.orange_shulker_box": "color=#FF9933,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.magenta_shulker_box": "color=#D966D9,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.light_blue_shulker_box": "color=#6FC3F0,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.yellow_shulker_box": "color=#FFE14D,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.lime_shulker_box": "color=#8FE03A,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.pink_shulker_box": "color=#FF99BB,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.gray_shulker_box": "color=#777777,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.light_gray_shulker_box": "color=#B4B4B4,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.cyan_shulker_box": "color=#2BB7C4,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.purple_shulker_box": "color=#A45CE0,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.blue_shulker_box": "color=#5566FF,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.brown_shulker_box": "color=#A8713F,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.green_shulker_box": "color=#7A9A2E,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.red_shulker_box": "color=#E0453C,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3",
+  "block.minecraft.black_shulker_box": "color=#555555,fx=\"bob(speed=1,amp=2,time=1)\",cooldown=3"
+}
