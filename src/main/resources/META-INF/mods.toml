@@ -10,6 +10,9 @@ authors="repairbear"
 displayTest="IGNORE_ALL_VERSION"
 description='''TextMeta effects for more text.'''
 
+[[mixins]]
+config="textmeta_more.mixins.json"
+
 [[dependencies.textmeta_more]]
 modId="forge"
 mandatory=true

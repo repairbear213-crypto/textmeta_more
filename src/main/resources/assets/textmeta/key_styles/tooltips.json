@@ -1,4 +1,6 @@
 {
   "tooltip.textmeta_more.totem_of_undying": "color=#B8F5B0,fx=wave(speed=0.6,amp=0.6)",
-  "tooltip.textmeta_more.enchanted_overlay": "fx=\"pulse(speed=1,amp=0.25,phase=0.4,time=1)\",stagger=0.08,cooldown=3"
+  "tooltip.textmeta_more.enchanted_overlay": "fx=\"pulse(speed=1,amp=0.25,phase=0.4,time=1)\",stagger=0.08,cooldown=3",
+  "tooltip.textmeta_more.attribute_up": "fx=\"wave(speed=0.6,amp=0.6)\"",
+  "tooltip.textmeta_more.attribute_down": "fx=\"shake(speed=12,amp=0.35)\""
 }

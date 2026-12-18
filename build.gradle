@@ -27,5 +27,6 @@ processResources {
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 jar {
     archiveFileName = "textmeta_more-${project.version}-1.20.1-forge.jar"
+    manifest { attributes 'MixinConfigs': 'textmeta_more.mixins.json' }
     finalizedBy 'reobfJar'
 }

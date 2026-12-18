@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.2
+
+- Added effects for wood items, building blocks, colored blocks and natural blocks (including Quark, Supplementaries and Amendments).
+- Waxed corundum shines more brightly.
+- Calmer Furnace and Blast Furnace effects.
+
+## 0.4.1
+
+- Quark's attribute tooltip numbers now have effects (a config option turns this off).
+
 ## 0.4.0
 
 - Added support for Amendments, Quark and Supplementaries.

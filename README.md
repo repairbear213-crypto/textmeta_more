@@ -6,6 +6,7 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 - Potion effects, enchantments, music discs and command errors are animated too.
 - Ores, redstone items, mob heads, shulker boxes and boss names have effects.
 - Enchanted item names get an extra ripple in tooltips.
+- Wood, building, colored and natural blocks have effects, including Quark's.
 - Advancement titles, workstations, tools, materials and food are animated.
 - Deep Dark themed names glitch from time to time.
 - The Totem of Undying gets a new tooltip line.
@@ -13,6 +14,10 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 ## Supported mods
 
 Amendments, Quark, Supplementaries.
+
+## Configuration
+
+`config/textmeta_more-client.toml`: set `quark.attributeEffects` to `false` to turn off the effects on Quark's attribute tooltip.
 
 ## Requirements
 

@@ -53,5 +53,7 @@
   "block.amendments.hanging_flower_pot": "color=#E0907A,fx=\"wave(speed=0.4,amp=0.8,phase=0.4)\"",
   "block.amendments.skull_pile": "color=#BFD8E8,fx=\"shake(speed=18,amp=0.6,time=0.5)\",cooldown=3",
   "block.amendments.double_cake": "color=#FFC0C8,fx=\"bob(speed=0.6,amp=1)\"",
-  "block.amendments.directional_cake": "color=#FFC0C8,fx=\"bob(speed=0.6,amp=1)\""
+  "block.amendments.directional_cake": "color=#FFC0C8,fx=\"bob(speed=0.6,amp=1)\"",
+  "block.amendments.carpet_stairs": "color=#C8C8D0,fx=\"wave(speed=0.4,amp=0.3,phase=0.5)\"",
+  "block.amendments.carpet_slab": "color=#C8C8D0,fx=\"wave(speed=0.4,amp=0.3,phase=0.5)\""
 }

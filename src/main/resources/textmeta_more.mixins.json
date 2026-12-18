@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.repair.textmetavanilla.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [],
+  "client": [
+    "QuarkAttributeTooltipsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

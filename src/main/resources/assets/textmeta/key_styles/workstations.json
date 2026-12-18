@@ -1,6 +1,6 @@
 {
-  "block.minecraft.furnace": "fx=\"fade(from=#FF9933,to=#FFD27A,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5) fade(from=#FFD27A,to=#FF9933,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5)\"",
-  "block.minecraft.blast_furnace": "fx=\"fade(from=#8FC8FF,to=#FFFFFF,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5) fade(from=#FFFFFF,to=#8FC8FF,time=0.5)+wave(speed=2,amp=0.6,phase=2,time=0.5)\"",
+  "block.minecraft.furnace": "fx=\"fade(from=#FF9933,to=#FFD27A,time=1.5)+wave(speed=0.66667,amp=0.4,phase=1.2,time=1.5) fade(from=#FFD27A,to=#FF9933,time=1.5)+wave(speed=0.66667,amp=0.4,phase=1.2,time=1.5)\"",
+  "block.minecraft.blast_furnace": "fx=\"fade(from=#8FC8FF,to=#FFFFFF,time=1.5)+wave(speed=0.66667,amp=0.4,phase=1.2,time=1.5) fade(from=#FFFFFF,to=#8FC8FF,time=1.5)+wave(speed=0.66667,amp=0.4,phase=1.2,time=1.5)\"",
   "block.minecraft.smoker": "color=#B8A090,fx=\"wave(speed=0.35,amp=1,phase=0.8)\"",
   "block.minecraft.anvil": "color=#A8A8B0,fx=\"shake(speed=25,amp=0.7,time=0.3)\",cooldown=2.5",
   "block.minecraft.chipped_anvil": "color=#A8A8B0,fx=\"shake(speed=25,amp=1.0,time=0.3)\",cooldown=2.5",
