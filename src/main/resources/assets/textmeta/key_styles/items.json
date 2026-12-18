@@ -3,7 +3,7 @@
   "item.minecraft.prismarine_shard": "fx=\"fade(from=#3FA89A,to=#8FE8FF,time=2.5) fade(from=#8FE8FF,to=#3FA89A,time=2.5)\"",
   "item.minecraft.prismarine_crystals": "fx=\"fade(from=#3FA89A,to=#8FE8FF,time=2.5) fade(from=#8FE8FF,to=#3FA89A,time=2.5)\"",
   "item.minecraft.ender_pearl": "fx=\"fade(from=#3DDC97,to=#B36BFF,time=2) fade(from=#B36BFF,to=#3DDC97,time=2)\"",
-  "item.minecraft.ender_eye": "fx=\"fade(from=#3DDC97,to=#B36BFF,time=2)+textmeta_more:random_spin(time=2) fade(from=#B36BFF,to=#3DDC97,time=2)+textmeta_more:random_spin(time=2)\"",
+  "item.minecraft.ender_eye": "fx=\"fade(from=#3DDC97,to=#B36BFF,time=2) fade(from=#B36BFF,to=#3DDC97,time=2)\",fx_add=\"spin(turns=1,random=0.15,every=1.2,lasts=0.6)\"",
   "item.minecraft.heart_of_the_sea": "color=#4F9DFF,fx=\"wave(speed=0.7,amp=1.2)\"",
   "item.minecraft.nautilus_shell": "color=#7FB8FF,fx=\"bob(speed=0.3,amp=1)\"",
   "item.minecraft.dragon_breath": "fx=\"fade(from=#B057E8,to=#FF7AC8,time=1.5)+wave(speed=0.66667,amp=1,time=1.5) fade(from=#FF7AC8,to=#B057E8,time=1.5)+wave(speed=0.66667,amp=1,time=1.5)\"",

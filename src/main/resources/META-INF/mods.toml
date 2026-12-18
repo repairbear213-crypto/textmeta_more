@@ -27,6 +27,6 @@ side="CLIENT"
 [[dependencies.textmeta_more]]
 modId="textmeta"
 mandatory=true
-versionRange="[0.11.0,)"
+versionRange="[0.12.0,)"
 ordering="AFTER"
 side="CLIENT"

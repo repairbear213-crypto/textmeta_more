@@ -10,9 +10,13 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 - Deep Dark themed names glitch from time to time.
 - The Totem of Undying gets a new tooltip line.
 
+## Supported mods
+
+Amendments, Quark, Supplementaries.
+
 ## Requirements
 
-Minecraft 1.20.1, Forge 47+, TextMeta 0.11.0+. Client side only.
+Minecraft 1.20.1, Forge 47+, TextMeta 0.12.0+. Client side only.
 
 ## Customization
 

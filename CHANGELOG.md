@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0
+
+- Added support for Amendments, Quark and Supplementaries.
+- Requires TextMeta 0.12.0 or newer.
+
 ## 0.3.3
 
 - Added effects for advancement titles, workstations, tools, materials and food.
