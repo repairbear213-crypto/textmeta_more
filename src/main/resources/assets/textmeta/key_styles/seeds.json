@@ -1,0 +1,11 @@
+{
+  "item.minecraft.wheat_seeds": "color=#E8C84A,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.beetroot_seeds": "color=#C84058,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.melon_seeds": "color=#8FD03A,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.pumpkin_seeds": "color=#FF9933,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.torchflower_seeds": "color=#FF9933,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.pitcher_pod": "color=#6FC8E0,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.cocoa_beans": "color=#A8713F,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
+  "item.minecraft.nether_wart": "color=#9A3A40,fx=\"blink(speed=0.35,min=0.6)\"",
+  "block.minecraft.bedrock": "color=#5A5A66,fx=\"blink(speed=0.2,min=0.65)\""
+}

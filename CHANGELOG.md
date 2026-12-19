@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.3
+
+- Added effects for seeds, Nether Wart, Bedrock, Flax, Supplementaries metal doors and buntings.
+- Fixed glass effects that could not be seen; light-colored names now change more visibly.
+
 ## 0.4.2
 
 - Added effects for wood items, building blocks, colored blocks and natural blocks (including Quark, Supplementaries and Amendments).
