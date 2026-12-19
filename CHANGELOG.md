@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.6
+
+- Added effects for death messages, painting titles, biome names and the remaining Quark and Supplementaries entries.
+- Netherite tools and armor now follow the same rules as the lower tiers, with a new outline color.
+
+## 0.4.5
+
+- Added effects for mob names (matching their spawn eggs), villager professions, tropical fish types, projectiles and vehicles, including Quark, Supplementaries and Amendments.
+
 ## 0.4.4
 
 - Added effects for tools, armor, dyes, spawn eggs, pottery sherds, potions and most remaining vanilla items.

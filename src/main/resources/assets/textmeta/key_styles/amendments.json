@@ -55,5 +55,7 @@
   "block.amendments.double_cake": "color=#FFC0C8,fx=\"bob(speed=0.6,amp=1)\"",
   "block.amendments.directional_cake": "color=#FFC0C8,fx=\"bob(speed=0.6,amp=1)\"",
   "block.amendments.carpet_stairs": "color=#C8C8D0,fx=\"wave(speed=0.4,amp=0.3,phase=0.5)\"",
-  "block.amendments.carpet_slab": "color=#C8C8D0,fx=\"wave(speed=0.4,amp=0.3,phase=0.5)\""
+  "block.amendments.carpet_slab": "color=#C8C8D0,fx=\"wave(speed=0.4,amp=0.3,phase=0.5)\"",
+  "entity.amendments.medium_fireball": "fx=\"fade(from=#FF7A1A,to=#FFD83A,time=0.5)+wave(speed=2,amp=0.6,phase=1.5,time=0.5) fade(from=#FFD83A,to=#FF7A1A,time=0.5)+wave(speed=2,amp=0.6,phase=1.5,time=0.5)\"",
+  "entity.amendments.medium_dragon_fireball": "fx=\"fade(from=#B057E8,to=#FF7AC8,time=0.5)+wave(speed=2,amp=0.6,phase=1.5,time=0.5) fade(from=#FF7AC8,to=#B057E8,time=0.5)+wave(speed=2,amp=0.6,phase=1.5,time=0.5)\""
 }
