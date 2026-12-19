@@ -21,7 +21,7 @@ Amendments, Quark, Supplementaries.
 
 ## Requirements
 
-Minecraft 1.20.1, Forge 47+, TextMeta 0.12.0+. Client side only.
+Minecraft 1.20.1, Forge 47+, TextMeta 0.13.0+. Client side only.
 
 ## Customization
 

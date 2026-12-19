@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.4
+
+- Added effects for tools, armor, dyes, spawn eggs, pottery sherds, potions and most remaining vanilla items.
+- Advancement descriptions get a subtle motion.
+- Requires TextMeta 0.13.0 or newer.
+
 ## 0.4.3
 
 - Added effects for seeds, Nether Wart, Bedrock, Flax, Supplementaries metal doors and buntings.
