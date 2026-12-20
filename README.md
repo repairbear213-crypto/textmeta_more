@@ -17,9 +17,13 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 
 ## Supported mods
 
-Amendments, Quark, Supplementaries.
+Amendments, L_Ender's Cataclysm, Quark, Supplementaries.
+
+In L_Ender's Cataclysm, Ignis's name on the boss bar changes with his form (fire, then soul fire).
 
 ## Configuration
+
+Each category can be switched off in the TextMeta settings (`/textmetademo`): `textmeta_more_vanilla`, `textmeta_more_mods`, `textmeta_more_tooltips`, `textmeta_more_advancements` and `textmeta_more_ui`.
 
 `config/textmeta_more-client.toml`: set `quark.attributeEffects` to `false` to turn off the effects on Quark's attribute tooltip.
 
@@ -32,6 +36,8 @@ Minecraft 1.20.1, Forge 47+, TextMeta 0.14.0+. Client side only.
 In a resource pack, add `assets/textmeta/key_styles/zz_custom.json` with the translation keys you want to change.
 
 Each category can be switched off in the TextMeta settings (`/textmetademo`): `textmeta_more_vanilla`, `textmeta_more_mods`, `textmeta_more_tooltips`, `textmeta_more_advancements` and `textmeta_more_ui`.
+
+In L_Ender's Cataclysm, Ignis's name on the boss bar changes with his form (fire, then soul fire).
 
 ## License
 

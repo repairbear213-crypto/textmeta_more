@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+
+- Added support for L_Ender's Cataclysm: items, armor, summoning eyes, blocks, bosses and mobs, advancements, death messages, effects and subtitles.
+- Ignis has a fiery name that turns into a blue soul-fire name on the boss bar when he enters his second form.
+
 ## 0.5.2
 
 - Removed the effect on the predicted enchantment line of the enchanting table, which clashed with the enchantment's own effects.
