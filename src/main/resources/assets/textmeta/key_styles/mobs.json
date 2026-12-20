@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "entity.minecraft.warden": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
   "item.minecraft.warden_spawn_egg": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
   "entity.minecraft.wither": "color=#8C8C8C,fx=\"shake(speed=14,amp=1.5)\"",

@@ -1,0 +1,21 @@
+{
+  "_group": "textmeta_more_ui",
+  "_intensity": 0.6,
+  "subtitles.ambient.*": "color=#9098A8,fx=\"blink(speed=0.3,min=0.6)\"",
+  "subtitles.block.*": "fx=\"bob(speed=0.8,amp=0.3)\"",
+  "subtitles.chiseled_bookshelf.*": "fx=\"bob(speed=0.8,amp=0.3)\"",
+  "subtitles.enchant.*": "color=#B070E0,fx=\"pulse(speed=0.7,amp=0.12)\"",
+  "subtitles.event.*": "color=#D07A72,fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "subtitles.item.*": "fx=\"bob(speed=0.8,amp=0.3)\"",
+  "subtitles.particle.*": "fx=\"blink(speed=0.5,min=0.7)\"",
+  "subtitles.ui.*": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "subtitles.weather.*": "color=#7FA8D8,fx=\"wave(speed=0.4,amp=0.5,phase=0.4)\"",
+  "subtitles.entity.*": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "subtitles.entity.*.death": "color=#8A9096,fx=\"blink(speed=0.6,min=0.2)\"",
+  "subtitles.entity.*.hurt": "color=#D07A72,fx=\"shake(speed=8,amp=0.25,time=0.4)\",cooldown=2",
+  "subtitles.entity.*.attack*": "color=#D07A72,fx=\"shake(speed=8,amp=0.25,time=0.4)\",cooldown=2",
+  "subtitles.entity.*.ambient": "fx=\"wave(speed=0.4,amp=0.4,phase=0.3)\"",
+  "subtitles.entity.*.step": "fx=\"bob(speed=1.2,amp=0.4)\"",
+  "subtitles.entity.*.swim": "color=#6FC8E8,fx=\"wave(speed=0.7,amp=0.5,phase=0.5)\"",
+  "subtitles.entity.*.explode": "fx=\"shatter(time=1.2)\",cooldown=4"
+}

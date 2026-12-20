@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_advancements",
   "advancements.end.kill_dragon.title": "fx=\"fade(from=#B057E8,to=#FF7AC8,time=1.5)+wave(speed=0.66667,amp=1.2,time=1.5) fade(from=#FF7AC8,to=#B057E8,time=1.5)+wave(speed=0.66667,amp=1.2,time=1.5)\"",
   "advancements.nether.summon_wither.title": "color=#8C8C8C,fx=\"shake(speed=14,amp=0.8)\"",
   "advancements.end.elytra.title": "color=#D9B8FF,fx=\"wave(speed=1,amp=1.6,phase=0.9)\"",

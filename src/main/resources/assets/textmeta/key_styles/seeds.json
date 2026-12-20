@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "item.minecraft.wheat_seeds": "color=#E8C84A,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
   "item.minecraft.beetroot_seeds": "color=#C84058,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",
   "item.minecraft.melon_seeds": "color=#8FD03A,fx=\"bob(speed=1.5,amp=0.8,time=0.66667)\",stagger=0.08,cooldown=2.5",

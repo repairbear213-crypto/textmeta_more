@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "block.minecraft.acacia_door": "color=#D0723C,fx=\"wave(speed=0.3,amp=0.5,phase=0.3)\"",
   "block.minecraft.acacia_fence": "color=#D0723C,fx=\"wave(speed=0.3,amp=0.5,phase=0.3)\"",
   "block.minecraft.acacia_fence_gate": "color=#D0723C,fx=\"wave(speed=0.3,amp=0.5,phase=0.3)\"",

@@ -1,0 +1,11 @@
+{
+  "_group": "textmeta_more_ui",
+  "rules": [
+    {
+      "match": "(?:Level Requirement:\\s*|必要なコスト：)(\\d+)",
+      "group": 1,
+      "min": 30,
+      "style": "fx=\"rainbow(speed=0.5,sat=0.5)\""
+    }
+  ]
+}

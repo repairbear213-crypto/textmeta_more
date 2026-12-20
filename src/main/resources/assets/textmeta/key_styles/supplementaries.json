@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_mods",
   "_requires": "supplementaries",
   "block.supplementaries.sconce": "fx=\"fade(from=#FFB347,to=#FF7A1A,time=0.6)+wave(speed=1.66667,amp=0.5,phase=1.5,time=0.6) fade(from=#FF7A1A,to=#FFB347,time=0.6)+wave(speed=1.66667,amp=0.5,phase=1.5,time=0.6)\"",
   "block.supplementaries.sconce_soul": "fx=\"fade(from=#3FD8E0,to=#C8FFFF,time=0.6)+wave(speed=1.66667,amp=0.5,phase=1.5,time=0.6) fade(from=#C8FFFF,to=#3FD8E0,time=0.6)+wave(speed=1.66667,amp=0.5,phase=1.5,time=0.6)\"",

@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_tooltips",
   "enchantment.level.3": "fx=\"pulse(speed=0.8,amp=0.12)\"",
   "enchantment.level.4": "fx=\"pulse(speed=0.8,amp=0.12)\"",
   "enchantment.level.5": "fx=\"pulse(speed=0.8,amp=0.12)\"",

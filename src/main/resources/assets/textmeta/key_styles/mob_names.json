@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "entity.minecraft.allay": "color=#6FC3F0,fx=\"wave(speed=0.5,amp=1.2,phase=0.7)\"",
   "entity.minecraft.axolotl": "color=#FFA8CF,fx=\"wave(speed=1,amp=1,phase=0.8)\"",
   "entity.minecraft.bat": "color=#8A6A58,fx=\"wave(speed=0.5,amp=1.2,phase=0.7)\"",

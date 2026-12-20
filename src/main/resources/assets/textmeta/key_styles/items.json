@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "item.minecraft.end_crystal": "fx=\"fade(from=#FF8FD0,to=#B070FF,time=2)+bob(speed=0.5,amp=1,time=2) fade(from=#B070FF,to=#FF8FD0,time=2)+bob(speed=0.5,amp=1,time=2)\"",
   "item.minecraft.prismarine_shard": "fx=\"fade(from=#3FA89A,to=#8FE8FF,time=2.5) fade(from=#8FE8FF,to=#3FA89A,time=2.5)\"",
   "item.minecraft.prismarine_crystals": "fx=\"fade(from=#3FA89A,to=#8FE8FF,time=2.5) fade(from=#8FE8FF,to=#3FA89A,time=2.5)\"",

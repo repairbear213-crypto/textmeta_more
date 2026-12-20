@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "enchantment.minecraft.swift_sneak": "color=#29DFEB,outline=#03343A,fx=glitch(interval=1.6,chance=0.2,length=0.25)",
   "enchantment.minecraft.protection": "fx=\"fade(from=#C77DFF,to=#6FE7FF,time=2) fade(from=#6FE7FF,to=#C77DFF,time=2)\"",
   "enchantment.minecraft.fire_protection": "fx=\"fade(from=#C77DFF,to=#6FE7FF,time=2) fade(from=#6FE7FF,to=#C77DFF,time=2)\"",

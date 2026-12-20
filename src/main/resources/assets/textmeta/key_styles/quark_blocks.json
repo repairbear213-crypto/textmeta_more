@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_mods",
   "_requires": "quark",
   "block.quark.charcoal_block": "color=#4A4A52,fx=\"fade(from=#4A4A52,to=#AEAEB1,time=0.4) fade(from=#AEAEB1,to=#4A4A52,time=0.4)\",stagger=0.06,cooldown=5",
   "block.quark.thatch": "color=#D9C35A,fx=\"wave(speed=0.3,amp=0.5,phase=0.3)\"",

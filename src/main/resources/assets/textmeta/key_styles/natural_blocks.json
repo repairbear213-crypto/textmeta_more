@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "block.minecraft.allium": "color=#C47DE8,fx=\"wave(speed=0.6,amp=0.7,phase=0.5)\"",
   "block.minecraft.azalea": "color=#6FAF4A,fx=\"wave(speed=0.6,amp=0.6,phase=0.5)\"",
   "block.minecraft.azure_bluet": "color=#EDEDED,fx=\"wave(speed=0.6,amp=0.7,phase=0.5)\"",

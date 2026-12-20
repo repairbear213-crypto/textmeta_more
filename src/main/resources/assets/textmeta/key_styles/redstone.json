@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "item.minecraft.redstone": "fx=\"fade(from=#8B1A1A,to=#FF3B30,time=0.8) fade(from=#FF3B30,to=#8B1A1A,time=0.8)\"",
   "block.minecraft.redstone_block": "fx=\"fade(from=#8B1A1A,to=#FF3B30,time=0.8) fade(from=#FF3B30,to=#8B1A1A,time=0.8)\"",
   "block.minecraft.redstone_torch": "fx=\"fade(from=#8B1A1A,to=#FF3B30,time=0.8) fade(from=#FF3B30,to=#8B1A1A,time=0.8)\"",

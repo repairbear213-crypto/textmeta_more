@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "block.minecraft.black_banner": "color=#6A6A6A,fx=\"wave(speed=0.7,amp=1,phase=0.8)\"",
   "block.minecraft.black_bed": "color=#6A6A6A,fx=\"bob(speed=0.3,amp=0.8)\"",
   "block.minecraft.black_candle": "fx=\"fade(from=#6A6A6A,to=#B4B4B4,time=0.6)+wave(speed=1.66667,amp=0.4,phase=1.5,time=0.6) fade(from=#B4B4B4,to=#6A6A6A,time=0.6)+wave(speed=1.66667,amp=0.4,phase=1.5,time=0.6)\"",

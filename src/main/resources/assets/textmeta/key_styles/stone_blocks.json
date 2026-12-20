@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "block.minecraft.andesite": "color=#A0A098,fx=\"fade(from=#A0A098,to=#D4D4D1,time=0.4) fade(from=#D4D4D1,to=#A0A098,time=0.4)\",stagger=0.06,cooldown=5",
   "block.minecraft.andesite_slab": "color=#A0A098,fx=\"fade(from=#A0A098,to=#D4D4D1,time=0.4) fade(from=#D4D4D1,to=#A0A098,time=0.4)\",stagger=0.06,cooldown=5",
   "block.minecraft.andesite_stairs": "color=#A0A098,fx=\"fade(from=#A0A098,to=#D4D4D1,time=0.4) fade(from=#D4D4D1,to=#A0A098,time=0.4)\",stagger=0.06,cooldown=5",

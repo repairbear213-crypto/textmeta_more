@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "effect.minecraft.speed": "fx=\"wave(speed=1.6,amp=0.9)\"",
   "effect.minecraft.haste": "fx=\"shake(speed=18,amp=0.4)\"",
   "effect.minecraft.strength": "fx=\"pulse(speed=0.8,amp=0.25,phase=0.4)\"",

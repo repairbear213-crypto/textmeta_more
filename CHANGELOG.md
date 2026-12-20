@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.5.2
+
+- Removed the effect on the predicted enchantment line of the enchanting table, which clashed with the enchantment's own effects.
+- Made the warning shake on enchanting costs and "locked" or "too expensive" messages easier to see.
+
+## 0.5.1
+
+- Added effects for the attributes added by Forge (Swim Speed, Gravity, Step Height, Block Reach, Entity Reach, Name Tag Distance).
+- Made the statistics screen effects much subtler.
+- Removed the level 30 effect on enchanting table costs, which did not work.
+
+## 0.5.0
+
+- Requires textmeta 0.14.0 or newer.
+- Effects can now be switched off by category in the textmeta settings: vanilla, mods, tooltips, advancements and menus.
+- Added effects for menus: container titles, game modes, difficulties, the death screen, statistics, subtitles, "Now Playing" and join/leave messages.
+- Enchantment table costs of level 30 now get a special effect.
+
+## 0.4.8
+
+- Added individual effects for nearly all advancement titles and the advancement tab names, matched to each advancement's theme.
+- Advancement messages in chat now have effects too.
+- Added effects for Quark's trapped chests; trapped chests (including vanilla) now shake now and then.
+
 ## 0.4.7
 
 - Added effects for blocks without items (water, lava, fire, portals, crops, candle cakes, cauldrons and more).

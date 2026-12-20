@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_mods",
   "_requires": "quark",
   "item.quark.trowel": "color=#C8A878,fx=\"bob(speed=2.0000,amp=1,time=0.5)\",stagger=0.1,cooldown=3",
   "item.quark.slime_in_a_bucket": "color=#8CE05A,fx=\"pulse(speed=1.2,amp=0.2,phase=0.8)\"",

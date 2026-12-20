@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "painting.minecraft.alban.title": "color=#C29D62,fx=\"wave(speed=0.4,amp=0.5,phase=0.4)\",force_color",
   "painting.minecraft.aztec.title": "color=#B8A878,fx=\"fade(from=#B8A878,to=#DFD8C2,time=0.3) fade(from=#DFD8C2,to=#B8A878,time=0.3)\",stagger=0.07,cooldown=3,force_color",
   "painting.minecraft.aztec2.title": "color=#B8A878,fx=\"fade(from=#B8A878,to=#DFD8C2,time=0.3) fade(from=#DFD8C2,to=#B8A878,time=0.3)\",stagger=0.07,cooldown=3,force_color",

@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "item.minecraft.apple": "color=#FF5A4F,fx=\"bob(speed=0.6,amp=1)\"",
   "item.minecraft.bread": "color=#D9A04A,fx=\"bob(speed=0.6,amp=1)\"",
   "item.minecraft.beef": "color=#D8605A,fx=\"bob(speed=0.6,amp=1)\"",

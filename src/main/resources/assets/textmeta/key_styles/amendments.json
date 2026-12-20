@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_mods",
   "_requires": "amendments",
   "item.amendments.dye_bottle.white": "color=#F2F2F2,fx=\"wave(speed=0.5,amp=0.6,phase=0.5)\"",
   "item.amendments.dye_bottle.orange": "color=#FF9933,fx=\"wave(speed=0.5,amp=0.6,phase=0.5)\"",

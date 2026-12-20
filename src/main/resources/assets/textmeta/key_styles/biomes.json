@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "biome.minecraft.plains": "color=#6FAF4A,fx=\"wave(speed=0.5,amp=0.6,phase=0.5)\"",
   "biome.minecraft.sunflower_plains": "color=#FFD94A,fx=\"wave(speed=0.5,amp=0.6,phase=0.5)\"",
   "biome.minecraft.meadow": "color=#8FD05A,fx=\"wave(speed=0.5,amp=0.7,phase=0.5)\"",

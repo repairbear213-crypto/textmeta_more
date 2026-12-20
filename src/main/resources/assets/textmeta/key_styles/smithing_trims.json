@@ -1,4 +1,5 @@
 {
+  "_group": "textmeta_more_vanilla",
   "item.minecraft.smithing_template.applies_to": "fx=\"wave(speed=0.3,amp=0.3,phase=0.2)\"",
   "item.minecraft.smithing_template.armor_trim.additions_slot_description": "fx=\"wave(speed=0.3,amp=0.3,phase=0.2)\"",
   "item.minecraft.smithing_template.armor_trim.applies_to": "fx=\"wave(speed=0.3,amp=0.3,phase=0.2)\"",
