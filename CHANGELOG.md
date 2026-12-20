@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.1
+
+- Slowed down the name effects of Ignis (boss bar included).
+- Toned down the shaking of the Netherite Monstrosity names.
+
 ## 0.6.0
 
 - Added support for L_Ender's Cataclysm: items, armor, summoning eyes, blocks, bosses and mobs, advancements, death messages, effects and subtitles.
