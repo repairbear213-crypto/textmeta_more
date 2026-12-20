@@ -1,0 +1,23 @@
+{
+  "enchantment.level.3": "fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "enchantment.level.4": "fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "enchantment.level.5": "fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "enchantment.level.6": "fx=\"pulse(speed=1,amp=0.25)\"",
+  "enchantment.level.7": "fx=\"pulse(speed=1,amp=0.25)\"",
+  "enchantment.level.8": "fx=\"pulse(speed=1,amp=0.25)\"",
+  "enchantment.level.9": "fx=\"rainbow(speed=0.4,sat=0.5)+pulse(speed=1,amp=0.25)\"",
+  "enchantment.level.10": "fx=\"rainbow(speed=0.8,sat=0.7)+pulse(speed=1.4,amp=0.35)\"",
+  "attribute.name.generic.attack_damage": "color=#E0605A,fx=\"shake(speed=8,amp=0.3,time=0.5)\",cooldown=3",
+  "attribute.name.generic.attack_speed": "color=#FFD060,fx=\"bob(speed=2.5,amp=0.8,time=0.4)\",cooldown=2",
+  "attribute.name.generic.armor": "color=#A8B8C8,fx=\"pulse(speed=0.7,amp=0.15)\"",
+  "attribute.name.generic.armor_toughness": "color=#8898B0,fx=\"pulse(speed=0.5,amp=0.12)\"",
+  "attribute.name.generic.max_health": "color=#FF5A4F,fx=\"pulse(speed=1.3,amp=0.22)\"",
+  "attribute.name.generic.movement_speed": "color=#7FD8FF,fx=\"wave(speed=1.8,amp=0.8,phase=0.6)\"",
+  "attribute.name.generic.knockback_resistance": "color=#909090,fx=\"shake(speed=6,amp=0.2,time=0.5)\",cooldown=3",
+  "attribute.name.generic.attack_knockback": "color=#E09060,fx=\"shake(speed=8,amp=0.35,time=0.4)\",cooldown=3",
+  "attribute.name.generic.luck": "fx=\"fade(from=#6FE08A,to=#FFD94A,time=1.2) fade(from=#FFD94A,to=#6FE08A,time=1.2)\"",
+  "attribute.name.horse.jump_strength": "color=#C89A5A,fx=\"bob(speed=1.5,amp=2,time=0.66667)\",cooldown=1",
+  "attribute.name.generic.flying_speed": "color=#BFD8FF,fx=\"wave(speed=1.2,amp=1.2,phase=0.3)\"",
+  "attribute.name.generic.follow_range": "color=#C8C8A0,fx=\"blink(speed=0.6,min=0.4)\"",
+  "attribute.name.zombie.spawn_reinforcements": "color=#7AA05A,fx=\"shake(speed=9,amp=0.4,time=0.5)\",cooldown=3"
+}

@@ -8,6 +8,8 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 - Enchanted item names get an extra ripple in tooltips.
 - Wood, building, colored and natural blocks have effects, including Quark's.
 - Advancement titles, workstations, tools, materials and food are animated.
+- Smithing templates, armor trims, firework stars, banner patterns, enchantment levels and attribute names are animated.
+- Blocks without items, such as water, lava, fire, portals and crops, have effects.
 - Deep Dark themed names glitch from time to time.
 - The Totem of Undying gets a new tooltip line.
 

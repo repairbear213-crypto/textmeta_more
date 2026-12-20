@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.7
+
+- Added effects for blocks without items (water, lava, fire, portals, crops, candle cakes, cauldrons and more).
+- Added effects for smithing templates, armor trim patterns and materials.
+- Added effects for firework stars, shield colors, banner pattern names, bundles, crossbows and the Debug Stick.
+- Enchantment levels III and above now get stronger effects as the level rises.
+- Added effects for attribute names such as Attack Damage and Max Health.
+- Added the missing Levitation potion effects.
+
 ## 0.4.6
 
 - Added effects for death messages, painting titles, biome names and the remaining Quark and Supplementaries entries.

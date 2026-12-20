@@ -31,5 +31,6 @@
   "effect.minecraft.levitation": "fx=\"wave(speed=0.4,amp=1.8)\"",
   "effect.minecraft.unluck": "fx=\"flip()\",cooldown=4",
   "effect.minecraft.bad_omen": "fx=\"shake(speed=14,amp=0.6)\"",
-  "effect.minecraft.darkness": "fx=\"blink(speed=0.35,min=0.3)\""
+  "effect.minecraft.darkness": "fx=\"blink(speed=0.35,min=0.3)\"",
+  "item.minecraft.*.effect.levitation": "color=#D8C8FF,fx=\"wave(speed=0.4,amp=1.8)\""
 }
