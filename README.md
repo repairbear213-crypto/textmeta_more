@@ -19,7 +19,7 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 
 Amendments, L_Ender's Cataclysm, Quark, Supplementaries.
 
-In L_Ender's Cataclysm, Ignis's name on the boss bar changes with his form (fire, then soul fire).
+In L_Ender's Cataclysm, boss names have long, elaborate animations. On the boss bar, Ignis's name changes with his form (fire, then soul fire), and every boss's name turns into a faster, redder "rage" version below 30% health.
 
 ## Configuration
 
@@ -37,7 +37,7 @@ In a resource pack, add `assets/textmeta/key_styles/zz_custom.json` with the tra
 
 Each category can be switched off in the TextMeta settings (`/textmetademo`): `textmeta_more_vanilla`, `textmeta_more_mods`, `textmeta_more_tooltips`, `textmeta_more_advancements` and `textmeta_more_ui`.
 
-In L_Ender's Cataclysm, Ignis's name on the boss bar changes with his form (fire, then soul fire).
+In L_Ender's Cataclysm, boss names have long, elaborate animations. On the boss bar, Ignis's name changes with his form (fire, then soul fire), and every boss's name turns into a faster, redder "rage" version below 30% health.
 
 ## License
 

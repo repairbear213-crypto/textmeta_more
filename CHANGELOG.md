@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.1
+
+- Fixed some Cataclysm boss name effects (Ignis, Netherite Monstrosity, Scylla and their rage versions) not loading.
+
+## 0.7.0
+
+- Cataclysm boss names now have long, elaborate animations, one for each boss.
+- Boss names on the boss bar turn into a faster, redder "rage" version below 30% health.
+
 ## 0.6.1
 
 - Slowed down the name effects of Ignis (boss bar included).

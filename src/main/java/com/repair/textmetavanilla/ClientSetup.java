@@ -11,9 +11,9 @@ final class ClientSetup {
         ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, ClientConfig.SPEC);
         // LOW: run after other mods have edited the tooltip.
         MinecraftForge.EVENT_BUS.addListener(EventPriority.LOW, EnchantedOverlay::onTooltip);
-        // HIGHEST: swap the boss bar name before Cataclysm draws its own boss bar.
+        // HIGHEST: swap the boss bar names (Ignis form, rage) before Cataclysm draws its own boss bar.
         if (ModList.get().isLoaded("cataclysm")) {
-            MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, IgnisBossBar::onBossBar);
+            MinecraftForge.EVENT_BUS.addListener(EventPriority.HIGHEST, CataclysmBossBars::onBossBar);
         }
     }
 }
