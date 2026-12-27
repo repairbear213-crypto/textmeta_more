@@ -51,7 +51,7 @@
   "effect.cataclysm.ghost_sickness": "color=#8AD080,fx=\"blink(speed=0.5,min=0.5)\"",
   "effect.cataclysm.wetness": "color=#6AB0D0,fx=\"wave(speed=0.5,amp=0.5,phase=0.4)\"",
   "effect.cataclysm.lightning_hex": "color=#FFE060,fx=\"glitch(interval=2,chance=0.3,length=0.2)\"",
-  "effect.cataclysm.over_gravity": "color=#A8A0C0,fx=\"wave(speed=0.25,amp=1.2,phase=0.3)\"",
+  "effect.cataclysm.over_gravity": "color=#A8A0C0,fx=\"wave(speed=0.25,amp=1.2,phase=0.3,dir=down)\"",
   "effect.cataclysm.dragon_wound": "color=#E0453C,fx=\"pulse(speed=0.7,amp=0.12)\"",
   "trim_material.cataclysm.witherite": "color=#A08088,fx=\"fade(from=#A08088,to=#F0705A,time=0.2) fade(from=#F0705A,to=#A08088,time=0.2)\",stagger=0.07,cooldown=1.5",
   "trim_material.cataclysm.ignitium": "color=#E8A030,outline=#4A0E08,fx=\"fade(from=#E8A030,to=#FFD860,time=0.2) fade(from=#FFD860,to=#E8A030,time=0.2)\",stagger=0.07,cooldown=1.5",

@@ -1,0 +1,23 @@
+{
+  "_group": "textmeta_more_ui",
+  "_requires": "chalk",
+  "_intensity": 0.6,
+  "container.chalk.chalk_box": "color=#C8A070,fx=\"bob(speed=0.6,amp=0.5)\"",
+  "gui.chalk.symbol.center": "color=#F0F0F0,fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "gui.chalk.symbol.arrow": "color=#A8D8F0,fx=\"wave(speed=0.7,amp=0.7,phase=0.5)\"",
+  "gui.chalk.symbol.house": "color=#F0C878,fx=\"bob(speed=0.7,amp=0.6)\"",
+  "gui.chalk.symbol.check": "color=#7FD06A,fx=\"pulse(speed=0.8,amp=0.12)\"",
+  "gui.chalk.symbol.cross": "color=#E0605A,fx=\"shake(speed=7,amp=0.25,time=0.4)\",cooldown=3",
+  "gui.chalk.symbol.heart": "color=#F08AB0,fx=\"pulse(speed=1.2,amp=0.18)\"",
+  "gui.chalk.symbol.skull": "color=#B8B8C0,fx=\"glitch(interval=2.5,chance=0.25,length=0.2)\",cooldown=3",
+  "gui.chalk.symbol.pickaxe": "color=#A8B0C0,fx=\"shake(speed=6,amp=0.2,time=0.4)\",cooldown=3",
+  "gui.chalk.no_symbols_unlocked": "color=#8A9096,fx=\"blink(speed=0.3,min=0.6)\"",
+  "gui.chalk.unlocked_symbol_message": "fx=\"fade(from=#F0F0F0,to=#F0D890,time=2) fade(from=#F0D890,to=#F0F0F0,time=2)\"",
+  "chalk.subtitles.chalk_broken": "fx=\"shatter(time=1.2)\",cooldown=4",
+  "chalk.subtitles.mark_drawn": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "chalk.subtitles.chalk_box_changed": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "chalk.subtitles.chalk_box_opens": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "chalk.subtitles.chalk_box_closes": "fx=\"wave(speed=0.3,amp=0.25,phase=0.2)\"",
+  "chalk.subtitles.glow_applied": "color=#C8F0FF,fx=\"blink(speed=0.5,min=0.6)\"",
+  "chalk.subtitles.mark_removed": "color=#C8C8D0,fx=\"blink(speed=0.4,min=0.6)\""
+}

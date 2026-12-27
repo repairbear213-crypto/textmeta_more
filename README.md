@@ -17,7 +17,7 @@ Adds [TextMeta](https://github.com/repairbear213-crypto/textmeta) text effects t
 
 ## Supported mods
 
-Amendments, L_Ender's Cataclysm, Quark, Supplementaries.
+Amendments, Chalk, Farmer's Delight, L_Ender's Cataclysm, Legendary Survival Overhaul, Quark, Supplementaries.
 
 In L_Ender's Cataclysm, boss names have long, elaborate animations. On the boss bar, Ignis's name changes with his form (fire, then soul fire), and every boss's name turns into a faster, redder "rage" version below 30% health.
 
@@ -29,7 +29,7 @@ Each category can be switched off in the TextMeta settings (`/textmetademo`): `t
 
 ## Requirements
 
-Minecraft 1.20.1, Forge 47+, TextMeta 0.14.0+. Client side only.
+Minecraft 1.20.1, Forge 47+, TextMeta 0.15.1+. Client side only.
 
 ## Customization
 

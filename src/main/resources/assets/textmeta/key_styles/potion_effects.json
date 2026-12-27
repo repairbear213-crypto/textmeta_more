@@ -29,9 +29,9 @@
   "effect.minecraft.weakness": "fx=\"bob(speed=0.3,amp=1.2)\"",
   "effect.minecraft.poison": "fx=\"shake(speed=8,amp=0.7,time=0.6)\",cooldown=0.5",
   "effect.minecraft.wither": "fx=\"blink(speed=0.6,min=0.3)\"",
-  "effect.minecraft.levitation": "fx=\"wave(speed=0.4,amp=1.8)\"",
+  "effect.minecraft.levitation": "fx=\"wave(speed=0.4,amp=1.8,dir=up)\"",
   "effect.minecraft.unluck": "fx=\"flip()\",cooldown=4",
   "effect.minecraft.bad_omen": "fx=\"shake(speed=14,amp=0.6)\"",
   "effect.minecraft.darkness": "fx=\"blink(speed=0.35,min=0.3)\"",
-  "item.minecraft.*.effect.levitation": "color=#D8C8FF,fx=\"wave(speed=0.4,amp=1.8)\""
+  "item.minecraft.*.effect.levitation": "color=#D8C8FF,fx=\"wave(speed=0.4,amp=1.8,dir=up)\""
 }

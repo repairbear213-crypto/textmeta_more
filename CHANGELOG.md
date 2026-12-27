@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.1
+
+- Requires textmeta 0.15.1 or newer.
+- Added support for Legendary Survival Overhaul 3.0.0 (limb penalties, fresh water, hot stone and more).
+- Rising and falling names (such as Levitation, Great View From Up Here and Caves & Cliffs) now move in one direction.
+
+## 0.8.0
+
+- Added support for Chalk, Farmer's Delight and Legendary Survival Overhaul: items, blocks, effects, tooltips, advancements, death messages, subtitles, container names and more.
+
 ## 0.7.1
 
 - Fixed some Cataclysm boss name effects (Ignis, Netherite Monstrosity, Scylla and their rage versions) not loading.
